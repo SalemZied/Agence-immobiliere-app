@@ -1,0 +1,30 @@
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/contactform7/custom-styles/contact-form.php eiddo_qodef_contact_form7_text_styles_1 function */
+.cf7_custom_style_1 input.wpcf7-form-control.wpcf7-text, .cf7_custom_style_1 input.wpcf7-form-control.wpcf7-number, .cf7_custom_style_1 input.wpcf7-form-control.wpcf7-date, .cf7_custom_style_1 textarea.wpcf7-form-control.wpcf7-textarea, .cf7_custom_style_1 select.wpcf7-form-control.wpcf7-select, .cf7_custom_style_1 input.wpcf7-form-control.wpcf7-quiz { color: #b3b2b2;}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/contactform7/custom-styles/contact-form.php eiddo_qodef_contact_form7_focus_styles_1 function */
+.cf7_custom_style_1 input.wpcf7-form-control.wpcf7-text:focus, .cf7_custom_style_1 input.wpcf7-form-control.wpcf7-number:focus, .cf7_custom_style_1 input.wpcf7-form-control.wpcf7-date:focus, .cf7_custom_style_1 textarea.wpcf7-form-control.wpcf7-textarea:focus, .cf7_custom_style_1 select.wpcf7-form-control.wpcf7-select:focus, .cf7_custom_style_1 input.wpcf7-form-control.wpcf7-quiz:focus { color: #000000;}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/contactform7/custom-styles/contact-form.php eiddo_qodef_contact_form7_button_hover_styles_2 function */
+.cf7_custom_style_2 input.wpcf7-form-control.wpcf7-submit:not([disabled]):hover { background-color: rgba(0, 107, 86, 1);}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/error404/custom-styles/custom-styles.php eiddo_qodef_404_page_general_styles function */
+.error404 .qodef-content { background-image: url(../../../../uploads/2018/03/404.jpg);background-position: center 0;background-size: cover;background-repeat: no-repeat;}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/error404/custom-styles/custom-styles.php eiddo_qodef_404_title_styles function */
+.error404 .qodef-page-not-found .qodef-404-title { color: #ffffff;font-size: 72px;}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/error404/custom-styles/custom-styles.php eiddo_qodef_404_subtitle_styles function */
+.error404 .qodef-page-not-found .qodef-404-subtitle { color: #ffffff;font-family: PT Sans;font-size: 18px;}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/error404/custom-styles/custom-styles.php eiddo_qodef_404_text_styles function */
+.error404 .qodef-page-not-found .qodef-404-text { color: #ffffff;}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/header/types/sticky-header/admin/custom-styles/sticky-header-custom-styles.php eiddo_qodef_sticky_header_styles function */
+.qodef-page-header .qodef-sticky-header .qodef-sticky-holder { background-color: rgba(0, 0, 0, 1);}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/header/types/sticky-header/admin/custom-styles/sticky-header-custom-styles.php eiddo_qodef_sticky_header_styles function */
+.qodef-page-header .qodef-sticky-header .qodef-sticky-holder { border-color: #000000;}
+
+/* generated in /home/qodeinteractive/eiddo/public_html/wp-content/themes/eiddo/framework/modules/header/types/top-header/admin/custom-styles/top-header-custom-styles.php eiddo_qodef_header_top_bar_styles function */
+.qodef-header-box .qodef-top-bar-background { height: 91px;}
+
